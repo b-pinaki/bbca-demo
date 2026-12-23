@@ -1,0 +1,22 @@
+{
+  "name": "BBCA · Basanta Bihar Cultural Association",
+  "short_name": "BBCA",
+  "description": "Events, Pujas, announcements, complaints and community for Basanta Bihar, Belghoria.",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#6e1218",
+  "theme_color": "#6e1218",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Report a problem", "url": "./index.html#new-complaint" },
+    { "name": "Events", "url": "./index.html#events" },
+    { "name": "Announcements", "url": "./index.html#notices" }
+  ]
+}
