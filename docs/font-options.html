@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BBCA font options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Tiro+Devanagari+Hindi&family=Inter:wght@400;500;600&family=Anek+Bangla:wght@400;500;600&family=Anek+Devanagari:wght@400;500;600&family=Noto+Serif+Display:wght@600&family=Noto+Serif+Bengali:wght@600&family=Noto+Serif+Devanagari:wght@600&family=Noto+Sans:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600&family=Gloock&family=Rozha+One&family=Instrument+Serif&family=Google+Sans:wght@400;500;600&family=Baloo+2:wght@700&family=Baloo+Da+2:wght@700&family=Hind:wght@400;600&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf9,#170b0c);--ink:light-dark(#1d1414,#f6ecea);--muted:light-dark(#6b5856,#bba7a4);--line:light-dark(#f0dccd,#3c2426);--panel:light-dark(#fff3e6,#231315);--crimson:#a31d25;--deep:#6e1218;--saffron:#f27925;--cream:#fff7e7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--deep);color:#fff;border-bottom:6px solid var(--saffron)}
+header h1{font:400 clamp(32px,5vw,50px)/1.05 Gloock,Georgia,serif;margin:0 0 12px}
+header p{color:#f7d9d4;max-width:70ch;margin:0 0 10px}
+.finding{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.finding div{background:rgb(255 255 255/.1);border-radius:12px;padding:12px 16px}.finding b{display:block;font:400 34px/1 Gloock,serif;color:#ffb27a}
+nav.jump{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+nav.jump a{flex:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+section.opt{border-bottom:1px solid var(--line)}
+.opt-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-bottom:6px}
+.opt-h h2{font:400 30px/1.1 Gloock,serif;margin:0}
+.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--panel);color:var(--crimson)}
+.tag.pick{background:var(--crimson);color:#fff}
+.verdict{color:var(--muted);max-width:75ch;margin:0 0 20px}
+.cols{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.card{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fffdf9;color:#1d1414;display:flex;flex-direction:column}
+.card .top{background:var(--deep);color:#fff;padding:22px 20px 20px;border-bottom:5px solid var(--saffron)}
+.card .k{font-family:var(--b);font-weight:600;font-size:14px;color:#ffb27a;margin:0 0 6px}
+.card .t{font-family:var(--h);font-weight:var(--hw,400);font-size:clamp(30px,3.2vw,38px);line-height:1.12;margin:0 0 10px}
+.card .l{font-family:var(--b);font-size:16px;line-height:1.6;color:#f7d9d4;margin:0}
+.card .bot{padding:18px 20px 20px;font-family:var(--b);display:grid;gap:8px}
+.card .s{font-family:var(--h);font-weight:var(--hw,400);font-size:24px;line-height:1.15;margin:0;color:#1d1414}
+.card .m{font-size:15px;color:#6b5856;margin:0}
+.card .btn{justify-self:start;background:var(--crimson);color:#fff;border-radius:999px;padding:10px 18px;font-weight:600;font-size:15px}
+.card .lang{font:600 12px Inter,sans-serif;color:#6b5856;padding:8px 20px 0;letter-spacing:0}
+.specs{margin-top:18px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:500;font-size:14px}
+.pc{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));margin-top:16px}
+.pc div{background:var(--panel);border-radius:12px;padding:14px 18px}.pc h3{font:600 15px Inter,sans-serif;margin:0 0 6px}.pc ul{margin:0;padding-left:1.1em}.pc li{margin:3px 0}
+.score{display:grid;gap:6px;margin-top:16px;max-width:560px}
+.score div{display:grid;grid-template-columns:170px 1fr 34px;gap:10px;align-items:center;font-size:14px}
+.score i{display:block;height:10px;border-radius:5px;background:var(--saffron)}.score span{background:var(--line);border-radius:5px}
+footer.band{color:var(--muted);font-size:14px}
+@media(max-width:560px){.score div{grid-template-columns:120px 1fr 30px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Font pairings for BBCA in three languages</h1>
+  <p>Each option keeps the Gloock + Inter idea, an elegant serif for titles and a clean sans for reading, but uses Google Fonts that also have proper Bengali and Hindi letters. Each card shows the same sample in all three languages.</p>
+  <div class="finding">
+    <div><b>1,961</b>Google font families checked</div>
+    <div><b>11</b>have Bengali letters</div>
+    <div><b>2</b>serifs have Bengali: Tiro Bangla and Noto Serif Bengali</div>
+    <div><b>2</b>families cover all three languages alone: Alkatra and Google Sans</div>
+  </div>
+</div></header>
+<nav class="jump" id="jump"></nav>
+<main id="opts"></main>
+<footer class="band"><div class="wrap">Catalogue checked against Google Fonts metadata on 23 December 2026. Every font listed is free and loads from Google Fonts. Scores are my judgement, not measurements.</div></footer>
+<script>
+{
+const T = {
+  en: { k: 'Belghoria · Kolkata 700056', t: 'Basanta Bihar Cultural Association', l: 'Pujas, gatherings, notices and neighbourly help for every home in Basanta Bihar.', s: 'Durga Puja 2027', m: 'Shashthi to Dashami · BBCA pandal', b: 'Book bhog coupons', n: 'English' },
+  bn: { k: 'বেলঘরিয়া · কলকাতা ৭০০০৫৬', t: 'বসন্ত বিহার কালচারাল অ্যাসোসিয়েশন', l: 'পুজো, মিলনমেলা, বিজ্ঞপ্তি আর প্রতিবেশীর সাহায্য, বসন্ত বিহারের প্রতিটি বাড়ির জন্য।', s: 'দুর্গাপুজো ২০২৭', m: 'ষষ্ঠী থেকে দশমী · বিবিসিএ প্যান্ডেল', b: 'ভোগের কুপন বুক করুন', n: 'বাংলা · Bengali' },
+  hi: { k: 'बेलघरिया · कोलकाता 700056', t: 'बसंत बिहार कल्चरल एसोसिएशन', l: 'पूजा, मिलन, सूचनाएँ और पड़ोसी की मदद, बसंत बिहार के हर घर के लिए।', s: 'दुर्गा पूजा 2027', m: 'षष्ठी से दशमी · बीबीसीए पंडाल', b: 'भोग कूपन बुक करें', n: 'हिन्दी · Hindi' }
+};
+const O = [
+  { id: 'tiro', name: 'Tiro Heritage', tag: 'Recommended', pick: true,
+    verdict: 'Closest to Gloock + Inter that still holds together in Bengali and Hindi. The Bengali and Hindi title fonts come from one studio (Tiro Typeworks, with Fiona Ross, who has designed Bengali type for decades), so all three languages share one hand. Anek gives the Inter feel in all three scripts.',
+    h: { en: "'Tiro Bangla'", bn: "'Tiro Bangla'", hi: "'Tiro Devanagari Hindi'" }, hw: 400,
+    b: { en: 'Inter', bn: "'Anek Bangla'", hi: "'Anek Devanagari'" },
+    spec: [['Titles', 'Tiro Bangla (its Latin)', 'Tiro Bangla', 'Tiro Devanagari Hindi'], ['Body', 'Inter', 'Anek Bangla', 'Anek Devanagari']],
+    pros: ['Titles look alike in all three languages: one studio drew them', 'Literary, heritage feel suits History, e-Magazine, governance', 'Inter kept for English reading and menus'],
+    cons: ['Titles have one weight only, like Gloock (no bold)', 'Less high-contrast than Gloock in English', 'Anek is slightly wider than Inter'],
+    sc: [5, 4, 4, 4] },
+  { id: 'noto', name: 'Noto Display', tag: 'Most consistent',
+    verdict: 'One Google family across everything. Noto Serif Display is a high-contrast display serif like Gloock, with matching Bengali and Devanagari serifs drawn to the same system. The safest choice for consistency and the widest range of weights.',
+    h: { en: "'Noto Serif Display'", bn: "'Noto Serif Bengali'", hi: "'Noto Serif Devanagari'" }, hw: 600,
+    b: { en: "'Noto Sans'", bn: "'Noto Sans Bengali'", hi: "'Noto Sans'" },
+    spec: [['Titles', 'Noto Serif Display 600', 'Noto Serif Bengali 600', 'Noto Serif Devanagari 600'], ['Body', 'Noto Sans', 'Noto Sans Bengali', 'Noto Sans (has Devanagari)']],
+    pros: ['Designed as one system: proportions and weights line up', '9 weights each, so real bold titles and fine hierarchy', 'Very reliable on old Android phones'],
+    cons: ['More neutral, less character than Gloock', 'Can feel "official" rather than festive', 'Noto Sans is plainer than Inter'],
+    sc: [4, 5, 5, 3] },
+  { id: 'gloock', name: 'Gloock kept', tag: 'Keeps your English look',
+    verdict: 'Keeps Gloock and Inter exactly for English, and gives Bengali and Hindi the closest high-contrast partners: Noto Serif Bengali at a heavy weight, and Rozha One, a sharp display Devanagari by Indian Type Foundry.',
+    h: { en: 'Gloock', bn: "'Noto Serif Bengali'", hi: "'Rozha One'" }, hw: 400, hwx: { bn: 600 },
+    b: { en: 'Inter', bn: "'Anek Bangla'", hi: "'Anek Devanagari'" },
+    spec: [['Titles', 'Gloock', 'Noto Serif Bengali 600', 'Rozha One'], ['Body', 'Inter', 'Anek Bangla', 'Anek Devanagari']],
+    pros: ['English looks exactly like the preview you liked', 'Rozha One matches Gloock\'s drama closely in Hindi', 'Inter + Anek give a modern reading feel'],
+    cons: ['Three different designers for titles: the languages look less alike', 'Bengali titles are calmer than English and Hindi', 'Gloock and Rozha have one weight only'],
+    sc: [3, 4, 3, 5] },
+  { id: 'google', name: 'Instrument + Google Sans', tag: 'One body font',
+    verdict: 'A slimmer, more fashionable English serif for titles, with Tiro for Bengali and Hindi titles. All reading text uses Google Sans, one of only two families that cover all three languages by itself, so body text is identical everywhere.',
+    h: { en: "'Instrument Serif'", bn: "'Tiro Bangla'", hi: "'Tiro Devanagari Hindi'" }, hw: 400,
+    b: { en: "'Google Sans'", bn: "'Google Sans'", hi: "'Google Sans'" },
+    spec: [['Titles', 'Instrument Serif', 'Tiro Bangla', 'Tiro Devanagari Hindi'], ['Body', 'Google Sans', 'Google Sans', 'Google Sans']],
+    pros: ['Body text truly identical in all three languages', 'Google Sans is friendly and very easy to read', 'Instrument Serif feels current and refined'],
+    cons: ['Instrument Serif is narrow and light: weak on small phone titles', 'Google Sans looks like Google products', 'Titles still mix two designers'],
+    sc: [4, 5, 4, 4] },
+  { id: 'baloo', name: 'Current: Baloo + Hind', tag: 'For comparison',
+    verdict: 'What the demo uses now. Rounded and festive, and it matches the emblem\'s lettering, but it does not have the editorial elegance of Gloock + Inter.',
+    h: { en: '"Baloo Da 2"', bn: '"Baloo Da 2"', hi: '"Baloo 2"' }, hw: 700,
+    b: { en: "'Hind Siliguri'", bn: "'Hind Siliguri'", hi: 'Hind' },
+    spec: [['Titles', 'Baloo Da 2', 'Baloo Da 2', 'Baloo 2'], ['Body', 'Hind Siliguri', 'Hind Siliguri', 'Hind']],
+    pros: ['One family per role across all three languages', 'Matches the emblem\'s rounded letters', 'Warm and festive'],
+    cons: ['Not the Gloock + Inter style you explored', 'Informal for audit reports and minutes', 'Baloo is widely used, so less distinctive'],
+    sc: [5, 5, 5, 2] }
+];
+const LBL = ['Looks alike in 3 languages', 'Reading comfort', 'Weights available', 'Gloock + Inter feel'];
+const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const card = (o, l) => {
+  const s = T[l], hw = (o.hwx && o.hwx[l]) || o.hw;
+  return `<div class="card" lang="${l}" style="--h:${o.h[l]},serif;--b:${o.b[l]},sans-serif;--hw:${hw}">
+    <div class="top"><p class="k">${s.k}</p><p class="t">${s.t}</p><p class="l">${s.l}</p></div>
+    <p class="lang">${s.n}</p>
+    <div class="bot"><p class="s">${s.s}</p><p class="m">${s.m}</p><span class="btn">${s.b}</span></div></div>`;
+};
+document.getElementById('jump').innerHTML = O.map(o => `<a href="#${o.id}">${esc(o.name)}</a>`).join('');
+document.getElementById('opts').innerHTML = O.map(o => `<section class="opt band" id="${o.id}"><div class="wrap">
+  <div class="opt-h"><h2>${esc(o.name)}</h2><span class="tag ${o.pick ? 'pick' : ''}">${esc(o.tag)}</span></div>
+  <p class="verdict">${esc(o.verdict)}</p>
+  <div class="cols">${['en', 'bn', 'hi'].map(l => card(o, l)).join('')}</div>
+  <div class="specs"><table><thead><tr><th>Role</th><th>English</th><th>Bengali</th><th>Hindi</th></tr></thead><tbody>${o.spec.map(r => `<tr>${r.map((c, i) => i ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>
+  <div class="pc"><div><h3>Strengths</h3><ul>${o.pros.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div><div><h3>Trade-offs</h3><ul>${o.cons.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div></div>
+  <div class="score">${o.sc.map((v, i) => `<div><em style="font-style:normal">${LBL[i]}</em><span><i style="width:${v * 20}%"></i></span><b>${v}/5</b></div>`).join('')}</div>
+</div></section>`).join('');
+}
+</script>
+</body>
+</html>
